@@ -1,2 +1,2 @@
 @echo off
-start "" "D:\Projects\Python\venv\Scripts\pythonw.exe" "D:\Projects\Python\sticky.pyw"
+start "" pythonw "%~dp0sticky.pyw"
